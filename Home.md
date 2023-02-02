@@ -1,5 +1,5 @@
 Welcome to the Heimdall wiki!
-`from eopsin.prelude import *
+```from eopsin.prelude import *
 
 @dataclass
 class winner(PlutusData) :
@@ -80,4 +80,4 @@ def check_winners(win: WinnerList, ctx: ScriptContext) -> Bool:
             allow_spend = i.lovelace
     spendingvalue = own_utxo.value.get(b"", {b"":0}).get(b"",0)
     res = spendingvalue == allow_spend
-    return res`
+    return res```
